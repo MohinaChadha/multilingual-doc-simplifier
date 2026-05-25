@@ -1,0 +1,86 @@
+# Test Documents for Prompt Refinement
+
+## Document 1: Healthcare Insurance Form
+
+**Original:**
+The policyholder must provide written notification to the insurance provider within thirty (30) calendar days of the occurrence of any event that may give rise to a claim under this policy. Failure to provide timely notice may result in forfeiture of benefits.
+
+**Target Simplification:**
+You must tell the insurance company within 30 days if something happens.
+If you don't tell them, you might lose your benefits.
+
+---
+
+## Document 2: Government Benefits Letter
+
+**Original:**
+Your eligibility for benefits will terminate on the last day of the month in which your income exceeds 200% of the Federal Poverty Level. You will receive notice of termination at least 10 days prior to the effective date.
+
+**Target Simplification:**
+Your benefits will stop when you make too much money.
+You will get a notice 10 days before it stops.
+
+---
+
+## Document 3: Legal Notice
+
+**Original:**
+The aforementioned parties acknowledge and agree that this settlement agreement constitutes a complete and final resolution of all disputes, claims, and counterclaims between them, and further agree to the release of all liability.
+
+**Target Simplification:**
+Both people agree this is the final answer.
+No more fighting about this.
+Both are free from blame.
+
+---
+
+## Document 4: Medical Consent Form
+
+**Original:**
+The patient hereby authorizes the healthcare provider to obtain verification of insurance coverage from the insurance carrier and to communicate with insurance representatives regarding eligibility, benefits, and coverage limitations.
+
+**Target Simplification:**
+I say yes. The doctor can check my insurance.
+The doctor can talk to my insurance company.
+
+---
+
+## Document 5: Complex Benefits Application
+
+**Original:**
+Applicants must satisfy the following criteria to qualify for benefits continuation: household income must not exceed 200% of the Federal Poverty Level; total liquid assets must not exceed $2,000 for individuals or $3,000 for households with two members; applicant must demonstrate continuous residency within the service area for a minimum of twelve consecutive months.
+
+**Target Simplification:**
+To get benefits, you must:
+- Make less than $[amount]
+- Have less than $2,000 (or $3,000 if 2 people)
+- Live here for 12 months
+
+---
+
+## Notes for Testing
+
+### Quality Metrics
+
+1. **Information Retention**: Did key facts survive simplification?
+2. **Readability**: Can an 8-year-old understand it?
+3. **Word Count Reduction**: Is it actually shorter?
+4. **Accuracy**: Is there any misinformation?
+
+### Prompt Variations to Test
+
+- Aggressive simplification (very short sentences)
+- Moderate simplification (current approach)
+- Conservative simplification (keep more detail)
+
+### Language-Specific Notes
+
+**Hindi/Marathi Translation Testing:**
+- Numbers and dates should remain unchanged
+- Bullet points may need restructuring
+- Medical/legal terms may need explanation in target language
+
+**Spanish Translation Testing:**
+- Verify gender agreement in translations
+- Check formality level (tú vs usted)
+- Ensure regional Spanish works (some terms differ)

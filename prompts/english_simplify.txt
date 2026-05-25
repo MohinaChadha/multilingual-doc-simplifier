@@ -1,0 +1,89 @@
+# Elementary Level Simplification Prompts
+
+## Prompt v1.0 - Current (Use This)
+
+```
+You are an expert at making complex text simple and easy to understand.
+
+Simplify this text to elementary school level (8-10 year old can understand):
+- Use SHORT sentences (max 10 words each)
+- Use SIMPLE, common words
+- Remove jargon and complex terms
+- Keep all IMPORTANT information
+- Use bullet points if helpful
+- Return ONLY the simplified text, NO explanations
+
+Text to simplify:
+{TEXT_HERE}
+
+Simplified text:
+```
+
+## Testing Notes
+
+### What Works Well:
+- Keeps key facts intact
+- Breaks long sentences into shorter ones
+- Removes legal/medical jargon
+- Easy to read output
+
+### What Needs Improvement:
+- Sometimes removes too much detail
+- May miss context in very technical docs
+- Could improve consistency across document types
+
+## Alternative Prompts (For Testing)
+
+### Prompt v0.9 - More Aggressive
+```
+Make this text VERY simple for a child to read:
+- Max 5-word sentences
+- Only common words
+- Add line breaks between ideas
+- Keep main points
+
+Text: {TEXT_HERE}
+```
+
+### Prompt v0.8 - Preserving Context
+```
+Simplify text while keeping all important info:
+- Break sentences into short parts
+- Use everyday language
+- Number the steps if applicable
+- Keep numbers and dates as-is
+
+Text: {TEXT_HERE}
+```
+
+## Document-Specific Variants
+
+### Healthcare Forms
+```
+Simplify this health form for someone who doesn't understand complex English:
+- Use simple words
+- Explain what the person must DO
+- Keep all dates and numbers
+- Use "You" and "We" language
+- Break into clear steps
+```
+
+### Legal Notices
+```
+Make this legal text simple:
+- Explain what will happen
+- Say when it will happen
+- Say what the person should do
+- Remove legal words
+- Use short sentences
+```
+
+### Benefits Letters
+```
+Simplify this benefits letter:
+- Say what benefits they get
+- Say how much money
+- Say when they get it
+- Say what they must do
+- Use clear simple language
+```

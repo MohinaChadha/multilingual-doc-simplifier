@@ -1,0 +1,15 @@
+PATIENT ELIGIBILITY VERIFICATION FORM
+
+The provider must verify patient eligibility through the insurance verification system prior to rendering services. Documentation of verification attempts must be maintained in the patient's file for a period of no less than seven (7) years in accordance with HIPAA regulations.
+
+Patient Authorization:
+The patient hereby authorizes the healthcare provider to obtain verification of insurance coverage from the insurance carrier and to communicate with insurance representatives regarding eligibility, benefits, and coverage limitations. This authorization remains valid for all future visits unless revoked in writing by the patient.
+
+Responsibilities:
+1. Verify insurance coverage within 24 hours of patient contact
+2. Obtain prior authorization for procedures if required
+3. Communicate any coverage limitations to patient in writing
+4. Maintain documentation of all verification attempts
+5. Update eligibility status prior to each visit
+
+Failure to verify eligibility may result in claim denial and patient liability for services rendered.
